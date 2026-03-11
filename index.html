@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Student Status Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Quản lý trạng thái sinh viên</h2>
+
+<div class="controls">
+
+<select id="filter">
+<option value="all">Tất cả</option>
+<option value="active">Hoạt động</option>
+<option value="inactive">Ngừng</option>
+</select>
+
+<div id="statusCount"></div>
+
+</div>
+
+<table>
+
+<thead>
+<tr>
+<th>Tên</th>
+<th>Trạng thái</th>
+<th>Hành động</th>
+</tr>
+</thead>
+
+<tbody id="studentTable"></tbody>
+
+</table>
+
+<script src="app.js"></script>
+
+</body>
+</html>
